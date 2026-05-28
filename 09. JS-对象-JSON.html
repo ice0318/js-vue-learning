@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-对象-JSON</title>
+</head>
+<body>
+    
+</body>
+<script>
+    /* var user={
+        name:'wbc',
+        age:18,
+        gender:'男',
+        lu(){
+            alert('撸管子');
+        }
+    }
+    alert(user.name);
+    user.lu(); */
+    var jsonstr='{"name":"wbc","age":18,"gender":"男","address":["宁波","杭州","北京"]}';
+    alert(jsonstr.name);
+    var jsonobj=JSON.parse(jsonstr);
+    alert(jsonobj.name);
+    var jsonstr2=JSON.stringify(jsonobj);
+    alert(jsonstr2);
+</script>
+</html>
